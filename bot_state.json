@@ -1,6 +1,6 @@
 {
-  "last_activity_at": "2026-12-24 10:00:33",
-  "transport": "proxy:221.167.189.46:8080",
+  "last_activity_at": "2026-12-24 22:32:24",
+  "transport": "direct",
   "consec_err": {},
   "last_proxy": "221.167.189.46:8080"
 }
