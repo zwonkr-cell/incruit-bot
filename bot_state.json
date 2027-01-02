@@ -1,6 +1,8 @@
 {
   "last_activity_at": "2027-01-02 00:17:29",
   "transport": "direct",
-  "consec_err": {},
+  "consec_err": {
+    "network": 1
+  },
   "last_proxy": "221.167.189.46:8080"
 }
